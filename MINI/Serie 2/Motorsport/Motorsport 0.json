@@ -1,0 +1,234 @@
+{
+  "year": 0,
+  "collection": "Motorsport",
+  "cards": [
+    {
+      "card": "1A",
+      "name": "Mercedes CLK-GTR",
+      "hubraum_ccm": "6895",
+      "leistung_kw": "454",
+      "drehzahl__u_min": "12",
+      "tempo_km_h": "331"
+    },
+    {
+      "card": "1B",
+      "name": "McLaren F1 GTR",
+      "hubraum_ccm": "6064",
+      "leistung_kw": "454",
+      "drehzahl__u_min": "12",
+      "tempo_km_h": "325"
+    },
+    {
+      "card": "1C",
+      "name": "Nissan R390",
+      "hubraum_ccm": "3498",
+      "leistung_kw": "452",
+      "drehzahl__u_min": "6",
+      "tempo_km_h": "328"
+    },
+    {
+      "card": "1D",
+      "name": "Porsche 911 GT1",
+      "hubraum_ccm": "3197",
+      "leistung_kw": "440",
+      "drehzahl__u_min": "6",
+      "tempo_km_h": "330"
+    },
+    {
+      "card": "2A",
+      "name": "Penske Mercedes-Benz IC 108C",
+      "hubraum_ccm": "2646",
+      "leistung_kw": "544",
+      "drehzahl__u_min": "8",
+      "tempo_km_h": "386"
+    },
+    {
+      "card": "2B",
+      "name": "Reynard Mercedes",
+      "hubraum_ccm": "2646",
+      "leistung_kw": "539",
+      "drehzahl__u_min": "8",
+      "tempo_km_h": "385"
+    },
+    {
+      "card": "2C",
+      "name": "Lola-Ford T96/00",
+      "hubraum_ccm": "2644",
+      "leistung_kw": "528",
+      "drehzahl__u_min": "8",
+      "tempo_km_h": "370"
+    },
+    {
+      "card": "2D",
+      "name": "Reynard Honda 961",
+      "hubraum_ccm": "2648",
+      "leistung_kw": "557",
+      "drehzahl__u_min": "8",
+      "tempo_km_h": "390"
+    },
+    {
+      "card": "3A",
+      "name": "Chevrolet Royal-Oak",
+      "hubraum_ccm": "5895",
+      "leistung_kw": "531",
+      "drehzahl__u_min": "8",
+      "tempo_km_h": "324"
+    },
+    {
+      "card": "3B",
+      "name": "Ford Thunderbird",
+      "hubraum_ccm": "5890",
+      "leistung_kw": "535",
+      "drehzahl__u_min": "8",
+      "tempo_km_h": "329"
+    },
+    {
+      "card": "3C",
+      "name": "Ford Miller-Lite",
+      "hubraum_ccm": "5890",
+      "leistung_kw": "533",
+      "drehzahl__u_min": "8",
+      "tempo_km_h": "330"
+    },
+    {
+      "card": "3D",
+      "name": "Chevrolet Monte-Carlo",
+      "hubraum_ccm": "5880",
+      "leistung_kw": "526",
+      "drehzahl__u_min": "8",
+      "tempo_km_h": "327"
+    },
+    {
+      "card": "4A",
+      "name": "Honda Accord",
+      "hubraum_ccm": "1998",
+      "leistung_kw": "214",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "272"
+    },
+    {
+      "card": "4B",
+      "name": "Ford Mondeo",
+      "hubraum_ccm": "1998",
+      "leistung_kw": "219",
+      "drehzahl__u_min": "6",
+      "tempo_km_h": "274"
+    },
+    {
+      "card": "4C",
+      "name": "Peugeot 406",
+      "hubraum_ccm": "1998",
+      "leistung_kw": "221",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "275"
+    },
+    {
+      "card": "4D",
+      "name": "BMW 320i",
+      "hubraum_ccm": "1996",
+      "leistung_kw": "207",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "270"
+    },
+    {
+      "card": "5A",
+      "name": "Opel Vectra",
+      "hubraum_ccm": "1998",
+      "leistung_kw": "216",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "268"
+    },
+    {
+      "card": "5B",
+      "name": "Nissan Primera 2.0e GT",
+      "hubraum_ccm": "1997",
+      "leistung_kw": "221",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "270"
+    },
+    {
+      "card": "5C",
+      "name": "Audi A4",
+      "hubraum_ccm": "1998",
+      "leistung_kw": "221",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "298"
+    },
+    {
+      "card": "5D",
+      "name": "Alfa Romeo 155",
+      "hubraum_ccm": "1996",
+      "leistung_kw": "205",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "270"
+    },
+    {
+      "card": "6A",
+      "name": "Mitsubishi Lancer Evolution",
+      "hubraum_ccm": "1997",
+      "leistung_kw": "213",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "228"
+    },
+    {
+      "card": "6B",
+      "name": "Toyota Celica GT-Four",
+      "hubraum_ccm": "1998",
+      "leistung_kw": "220",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "238"
+    },
+    {
+      "card": "6C",
+      "name": "Opel Astra Gsi",
+      "hubraum_ccm": "2962",
+      "leistung_kw": "213",
+      "drehzahl__u_min": "6",
+      "tempo_km_h": "220"
+    },
+    {
+      "card": "6D",
+      "name": "Subaru Imprezza",
+      "hubraum_ccm": "1994",
+      "leistung_kw": "221",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "225"
+    },
+    {
+      "card": "7A",
+      "name": "Seat Toledo Marathon",
+      "hubraum_ccm": "2100",
+      "leistung_kw": "243",
+      "drehzahl__u_min": "5",
+      "tempo_km_h": "220"
+    },
+    {
+      "card": "7B",
+      "name": "Schlesser Seat Buggy",
+      "hubraum_ccm": "2000",
+      "leistung_kw": "271",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "250"
+    },
+    {
+      "card": "7C",
+      "name": "Citroen ZX Rallye",
+      "hubraum_ccm": "2198",
+      "leistung_kw": "253",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "225"
+    },
+    {
+      "card": "7D",
+      "name": "Mitsubishi T3",
+      "hubraum_ccm": "2199",
+      "leistung_kw": "257",
+      "drehzahl__u_min": "4",
+      "tempo_km_h": "218"
+    },
+    {},
+    {},
+    {},
+    {}
+  ]
+}

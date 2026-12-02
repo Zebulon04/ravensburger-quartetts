@@ -1,0 +1,234 @@
+{
+  "year": 0,
+  "collection": "Pole Position",
+  "cards": [
+    {
+      "card": "1A",
+      "name": "Ferrari 643",
+      "hubraum_ccm": "3500",
+      "leistung_kw": "528",
+      "gewicht_kg": "505",
+      "geschwindigkeit_km_h": "345"
+    },
+    {
+      "card": "1B",
+      "name": "Ferrari 412 T2",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "526",
+      "gewicht_kg": "510",
+      "geschwindigkeit_km_h": "335"
+    },
+    {
+      "card": "1C",
+      "name": "Ferrari 310 T3",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "528",
+      "gewicht_kg": "510",
+      "geschwindigkeit_km_h": "338"
+    },
+    {
+      "card": "1D",
+      "name": "Ferrari F399",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "596",
+      "gewicht_kg": "515",
+      "geschwindigkeit_km_h": "344"
+    },
+    {
+      "card": "2A",
+      "name": "Jordan-Hart 194",
+      "hubraum_ccm": "3500",
+      "leistung_kw": "484",
+      "gewicht_kg": "500",
+      "geschwindigkeit_km_h": "325"
+    },
+    {
+      "card": "2B",
+      "name": "Jordan-Peugeot 195",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "489",
+      "gewicht_kg": "515",
+      "geschwindigkeit_km_h": "333"
+    },
+    {
+      "card": "2C",
+      "name": "Jordan-Mugen-Honda 198",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "539",
+      "gewicht_kg": "518",
+      "geschwindigkeit_km_h": "340"
+    },
+    {
+      "card": "2D",
+      "name": "Jordan-Mugen-Honda 199",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "592",
+      "gewicht_kg": "520",
+      "geschwindigkeit_km_h": "342"
+    },
+    {
+      "card": "3A",
+      "name": "McLaren-Peugeot MP4/9",
+      "hubraum_ccm": "3500",
+      "leistung_kw": "532",
+      "gewicht_kg": "500",
+      "geschwindigkeit_km_h": "336"
+    },
+    {
+      "card": "3B",
+      "name": "McLaren-Mercedes MP4/11",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "515",
+      "gewicht_kg": "510",
+      "geschwindigkeit_km_h": "330"
+    },
+    {
+      "card": "3C",
+      "name": "McLaren-Mercedes MP4/13",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "572",
+      "gewicht_kg": "510",
+      "geschwindigkeit_km_h": "345"
+    },
+    {
+      "card": "3D",
+      "name": "McLaren-Mercedes MP4/14",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "603",
+      "gewicht_kg": "510",
+      "geschwindigkeit_km_h": "348"
+    },
+    {
+      "card": "4A",
+      "name": "Benetton-Ford B 194",
+      "hubraum_ccm": "3500",
+      "leistung_kw": "506",
+      "gewicht_kg": "500",
+      "geschwindigkeit_km_h": "328"
+    },
+    {
+      "card": "4B",
+      "name": "Benetton-Renault B 195",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "521",
+      "gewicht_kg": "510",
+      "geschwindigkeit_km_h": "338"
+    },
+    {
+      "card": "4C",
+      "name": "Benetton-Renault B 196",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "526",
+      "gewicht_kg": "520",
+      "geschwindigkeit_km_h": "336"
+    },
+    {
+      "card": "4D",
+      "name": "Benetton-Supertec B199",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "573",
+      "gewicht_kg": "515",
+      "geschwindigkeit_km_h": "339"
+    },
+    {
+      "card": "5A",
+      "name": "Williams-Renault FW14",
+      "hubraum_ccm": "3500",
+      "leistung_kw": "521",
+      "gewicht_kg": "500",
+      "geschwindigkeit_km_h": "335"
+    },
+    {
+      "card": "5B",
+      "name": "Williams-Renault FW16",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "552",
+      "gewicht_kg": "510",
+      "geschwindigkeit_km_h": "335"
+    },
+    {
+      "card": "5C",
+      "name": "Williams-Renault FW19",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "537",
+      "gewicht_kg": "520",
+      "geschwindigkeit_km_h": "338"
+    },
+    {
+      "card": "5D",
+      "name": "Williams-Supertec FW21",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "577",
+      "gewicht_kg": "510",
+      "geschwindigkeit_km_h": "341"
+    },
+    {
+      "card": "6A",
+      "name": "Tyrrell-Yamaha 022",
+      "hubraum_ccm": "3500",
+      "leistung_kw": "521",
+      "gewicht_kg": "505",
+      "geschwindigkeit_km_h": "335"
+    },
+    {
+      "card": "6B",
+      "name": "Tyrrell-Yamaha 024",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "503",
+      "gewicht_kg": "525",
+      "geschwindigkeit_km_h": "330"
+    },
+    {
+      "card": "6C",
+      "name": "Tyrrell-Ford 026",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "537",
+      "gewicht_kg": "520",
+      "geschwindigkeit_km_h": "330"
+    },
+    {
+      "card": "6D",
+      "name": "BAR-Supertec 01",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "573",
+      "gewicht_kg": "525",
+      "geschwindigkeit_km_h": "332"
+    },
+    {
+      "card": "7A",
+      "name": "Ligier-Renault JS39",
+      "hubraum_ccm": "3500",
+      "leistung_kw": "510",
+      "gewicht_kg": "500",
+      "geschwindigkeit_km_h": "328"
+    },
+    {
+      "card": "7B",
+      "name": "Ligier-Mugen JS41",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "496",
+      "gewicht_kg": "516",
+      "geschwindigkeit_km_h": "334"
+    },
+    {
+      "card": "7C",
+      "name": "Ligier-Mugen JS43",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "506",
+      "gewicht_kg": "523",
+      "geschwindigkeit_km_h": "331"
+    },
+    {
+      "card": "7D",
+      "name": "Prost-Peugeot AP01",
+      "hubraum_ccm": "3000",
+      "leistung_kw": "543",
+      "gewicht_kg": "515",
+      "geschwindigkeit_km_h": "339"
+    },
+    {},
+    {},
+    {},
+    {}
+  ]
+}
